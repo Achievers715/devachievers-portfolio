@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dev Achievers — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <div class="brand">DevAchievers</div>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav class="nav" id="site-nav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero-section">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1 class="headline">We build pixel-perfect web experiences</h1>
+        <p class="lead">Hi — I'm <strong>Faruq Badmus</strong>. Web developer • Graphic designer • Email marketer.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#portfolio">View Portfolio</a>
+          <a class="btn outline" href="#contact">Hire Me</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- placeholder hero image (replace with your hero-bg.jpg) -->
+        <div class="hero-card">
+          <img src="assets/images/hero-placeholder.jpg" alt="Showcase" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section">
+    <div class="container about-inner">
+      <div class="about-photo reveal">
+        <img src="assets/images/profile-placeholder.jpg" alt="Faruq Badmus — Profile">
+      </div>
+      <div class="about-copy reveal">
+        <h2>About Me</h2>
+        <p>I’m a product-minded web developer and designer with 4+ years of experience building responsive websites, brand assets and email journeys that convert. I focus on clarity, performance, and meaningful UX.</p>
+        <ul class="about-points">
+          <li>Front-end development (HTML / CSS / JS)</li>
+          <li>Graphic & brand design (logos, banners)</li>
+          <li>Email marketing & automation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <h2 class="section-title reveal">Services</h2>
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <h3>Web Design</h3>
+          <p>Modern responsive layouts, accessible markup and fast performance.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>Graphic Design</h3>
+          <p>Branding, logos, social assets and marketing creatives.</p>
+        </article>
+        <article class="service-card reveal">
+          <h3>Email Marketing</h3>
+          <p>Campaign design, segmentation, automation & analytics.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio-section">
+    <div class="container">
+      <h2 class="section-title reveal">Portfolio</h2>
+
+      <div class="portfolio-grid">
+        <!-- portfolio item — add data-full attribute for lightbox larger image -->
+        <figure class="portfolio-item reveal">
+          <img src="assets/images/project1-placeholder.jpg" alt="Project 1" loading="lazy" data-full="assets/images/project1-placeholder.jpg">
+          <figcaption>
+            <strong>Project One</strong>
+            <span>Landing page • UI</span>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal">
+          <img src="assets/images/project2-placeholder.jpg" alt="Project 2" loading="lazy" data-full="assets/images/project2-placeholder.jpg">
+          <figcaption>
+            <strong>Project Two</strong>
+            <span>E-commerce • UI</span>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal">
+          <img src="assets/images/project3-placeholder.jpg" alt="Project 3" loading="lazy" data-full="assets/images/project3-placeholder.jpg">
+          <figcaption>
+            <strong>Project Three</strong>
+            <span>Branding • Graphics</span>
+          </figcaption>
+        </figure>
+
+        <figure class="portfolio-item reveal">
+          <img src="assets/images/project4-placeholder.jpg" alt="Project 4" loading="lazy" data-full="assets/images/project4-placeholder.jpg">
+          <figcaption>
+            <strong>Project Four</strong>
+            <span>Email templates</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX (hidden by default) -->
+  <div id="lightbox" aria-hidden="true">
+    <button id="lb-close" class="lb-close" aria-label="Close">✕</button>
+    <img id="lb-image" src="" alt="Expanded project">
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="container contact-inner">
+      <div class="contact-form reveal">
+        <h2>Contact</h2>
+        <!-- simple mailto form — replace mail@example.com -->
+        <form id="contactForm" action="mailto:mail@example.com" method="post" enctype="text/plain">
+          <label class="sr-only" for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Your email" required>
+
+          <label class="sr-only" for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Message" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send message</button>
+            <a class="btn outline" href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </form>
+      </div>
+
+      <aside class="contact-info reveal">
+        <h3>Get in touch</h3>
+        <p>Email: <a href="mailto:mail@example.com">mail@example.com</a></p>
+        <p>Location: Lagos, Nigeria</p>
+        <div class="socials">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Dev Achievers. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
